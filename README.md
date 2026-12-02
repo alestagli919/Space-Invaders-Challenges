@@ -435,6 +435,6 @@ Alejandro Liñán Tagliaferri
 
 ## 🎥 Vídeo demostrativo
 
-Demostración del funcionamiento de los siete retos obligatorios.
+En este vídeo se muestra el funcionamiento del videojuego y la comprobación de los siete retos obligatorios implementados.
 
-https://github.com/user-attachments/assets/ID_GENERADO
+https://github.com/user-attachments/assets/1aff9c4e-5067-41cd-87eb-89bcfabcf727
