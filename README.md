@@ -432,8 +432,9 @@ Alejandro Liñán Tagliaferri
 
 2.º ASIR — Curso 2026/2027
 
+
 ## 🎥 Vídeo demostrativo
 
-En este vídeo se demuestra el funcionamiento de los siete retos obligatorios del videojuego Space Invaders.
+Demostración del funcionamiento de los siete retos obligatorios.
 
-[▶️ Ver vídeo demostrativo](videos/demo.mp4)
+https://github.com/user-attachments/assets/ID_GENERADO
